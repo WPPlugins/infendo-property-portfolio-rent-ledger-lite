@@ -1,0 +1,174 @@
+/* Admin UI styles for Infendo Property Portfolio and Rent Ledger Lite */
+.wrap.infendo-pprl-ui {
+  margin: 18px 20px 28px 2px;
+  max-width: 1280px;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-shell {
+  background: #ffffff;
+  border: 1px solid #dfe5dc;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(17, 31, 25, 0.06);
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-header {
+  background: #213c30;
+  color: #f8f8f4;
+  padding: 22px 26px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-header h1 {
+  color: #ffffff;
+  margin: 4px 0 6px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 0;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-header p {
+  margin: 0;
+  color: rgba(248, 248, 244, 0.88);
+  font-size: 13px;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-header code {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-eyebrow {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: #a7f3d0;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-body {
+  background: #f8f8f4;
+  padding: 22px 26px;
+  display: grid;
+  gap: 18px;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-kpi {
+  background: #ffffff;
+  border: 1px solid #e2e7df;
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-kpi-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #5b675f;
+  font-weight: 600;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-kpi-val {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f2d27;
+  margin-top: 4px;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-card {
+  background: #ffffff;
+  border: 1px solid #e2e7df;
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-card h2 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  color: #1f2d27;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: #edf1eb;
+  color: #2d4238;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-badge.is-urgent,
+.wrap.infendo-pprl-ui .infendo-pprl-badge.is-pending,
+.wrap.infendo-pprl-ui .infendo-pprl-badge.is-vacant {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-badge.is-resolved,
+.wrap.infendo-pprl-ui .infendo-pprl-badge.is-paid,
+.wrap.infendo-pprl-ui .infendo-pprl-badge.is-occupied {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-table-wrap {
+  overflow-x: auto;
+}
+
+.wrap.infendo-pprl-ui .button-primary {
+  background: #245b43;
+  border-color: #1c4a36;
+  color: #ffffff;
+}
+
+.wrap.infendo-pprl-ui .button-primary:hover,
+.wrap.infendo-pprl-ui .button-primary:focus {
+  background: #1c4a36;
+  border-color: #163a2a;
+  color: #ffffff;
+}
+
+.wrap.infendo-pprl-ui .infendo-pprl-footer-note {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+@media screen and (max-width: 782px) {
+  .wrap.infendo-pprl-ui {
+    margin: 12px 10px 20px 0;
+  }
+
+  .wrap.infendo-pprl-ui .infendo-pprl-header,
+  .wrap.infendo-pprl-ui .infendo-pprl-body {
+    padding: 16px;
+  }
+
+  .wrap.infendo-pprl-ui .infendo-pprl-form input,
+  .wrap.infendo-pprl-ui .infendo-pprl-form select {
+    width: 100%;
+    max-width: none;
+  }
+}
